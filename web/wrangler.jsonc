@@ -1,0 +1,14 @@
+{
+  // The dashboard on Cloudflare Workers, built with OpenNext from this folder (web/):
+  // npm run cf:build, then npm run cf:deploy. Vercel keeps serving it until the switch.
+  // ATHMAR_STATE_URL, if used, is set on the Worker (dashboard or `wrangler secret put`).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "athmar-platinum-intelligence",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "observability": { "enabled": true }
+}
