@@ -7,3 +7,10 @@ outputs/
 *.db
 .env
 *.parquet
+
+# Cloudflare (OpenNext) build output
+web/.open-next/
+web/.wrangler/
+web/node_modules/
+web/.next/
+.dev.vars*

@@ -23,3 +23,7 @@ Recommended layout:
 - `ATHMAR_STATE_URL`: HTTPS read-only state endpoint
 
 No model mutation, trading action, holdout scoring or approval action belongs in this frontend.
+
+## Cloudflare Workers
+
+The web dashboard in `web/` also runs on Cloudflare Workers through OpenNext: from `web/`, `npm run cf:build`, then `npm run cf:deploy`. Cloudflare Workers Builds deploys the `athmar-platinum-intelligence` Worker from this repository (root directory `/web`).
